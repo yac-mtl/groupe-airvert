@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réalisations — Groupe AirVert</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script src="translations.js"></script><script src="components.js"></script><script>injectSharedComponents('realisations');</script>
+
+  <div class="page-hero"><div class="hero-lines"></div><div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html" data-i18n="breadcrumb.home">Accueil</a> / <span data-i18n="nav.realisations">Réalisations</span></div>
+    <div class="section-label" data-i18n="page.real.label">Nos Projets</div>
+    <h1><span data-i18n="page.real.h1a">Nos</span><em style="color:var(--lime);" data-i18n="page.real.h1b"> réalisations</em></h1>
+    <p class="subtitle" data-i18n="page.real.sub">Des projets réels, des clients satisfaits.</p>
+  </div></div>
+
+  <section>
+    <div class="gallery-filters reveal">
+      <button class="filter-btn active" data-filter="all" data-i18n="filter.all">Tous</button>
+      <button class="filter-btn" data-filter="wallhp" data-i18n="filter.wallhp">Thermopompe murale</button>
+      <button class="filter-btn" data-filter="centralhp" data-i18n="filter.centralhp">Thermopompe centrale</button>
+      <button class="filter-btn" data-filter="furnace" data-i18n="filter.furnace">Fournaise</button>
+      <button class="filter-btn" data-filter="ac" data-i18n="filter.ac">Climatiseur</button>
+      <button class="filter-btn" data-filter="replacement" data-i18n="filter.replacement">Remplacement</button>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" data-type="wallhp">
+        <div class="before-after">
+          <div class="ba-side before" data-label="Avant">🏚️</div>
+          <div class="ba-side after" data-label="Après">🌡️</div>
+        </div>
+        <div class="gallery-caption">
+          <h4 data-i18n="real1.title">Thermopompe murale — Laval</h4>
+          <p data-i18n="real1.desc">Installation double tête, salon et chambre principale</p>
+          <span class="tag" style="margin-top:0.5rem;" data-i18n="filter.wallhp">Murale</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-type="furnace">
+        <div class="before-after">
+          <div class="ba-side before" data-label="Avant">🔥</div>
+          <div class="ba-side after" data-label="Après">✨</div>
+        </div>
+        <div class="gallery-caption">
+          <h4 data-i18n="real2.title">Remplacement fournaise — Blainville</h4>
+          <p data-i18n="real2.desc">Fournaise 96% AFUE, économies 35%</p>
+          <span class="tag" style="margin-top:0.5rem;" data-i18n="filter.furnace">Fournaise</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-type="centralhp">
+        <div class="before-after">
+          <div class="ba-side before" data-label="Avant">🏠</div>
+          <div class="ba-side after" data-label="Après">💨</div>
+        </div>
+        <div class="gallery-caption">
+          <h4 data-i18n="real3.title">Thermopompe centrale — Terrebonne</h4>
+          <p data-i18n="real3.desc">Remplacement complet chauffage/clim</p>
+          <span class="tag" style="margin-top:0.5rem;" data-i18n="filter.centralhp">Centrale</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-type="ac">
+        <div class="before-after">
+          <div class="ba-side before" data-label="Avant">☀️</div>
+          <div class="ba-side after" data-label="Après">❄️</div>
+        </div>
+        <div class="gallery-caption">
+          <h4 data-i18n="real4.title">Climatiseur central — Sainte-Thérèse</h4>
+          <p data-i18n="real4.desc">Ajout climatiseur sur fournaise existante</p>
+          <span class="tag" style="margin-top:0.5rem;" data-i18n="filter.ac">Climatiseur</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-type="wallhp">
+        <div class="before-after">
+          <div class="ba-side before" data-label="Avant">🌡️</div>
+          <div class="ba-side after" data-label="Après">🏡</div>
+        </div>
+        <div class="gallery-caption">
+          <h4 data-i18n="real5.title">Thermopompe murale — Bois-des-Filion</h4>
+          <p data-i18n="real5.desc">Sous-sol complet, modèle hyper-inverter</p>
+          <span class="tag" style="margin-top:0.5rem;" data-i18n="filter.wallhp">Murale</span>
+        </div>
+      </div>
+
+      <div class="gallery-item reveal" data-type="replacement">
+        <div class="before-after">
+          <div class="ba-side before" data-label="Avant">🚿</div>
+          <div class="ba-side after" data-label="Après">💧</div>
+        </div>
+        <div class="gallery-caption">
+          <h4 data-i18n="real6.title">Remplacement chauffe-eau — Rosemère</h4>
+          <p data-i18n="real6.desc">Passage au modèle thermodynamique</p>
+          <span class="tag" style="margin-top:0.5rem;" data-i18n="filter.replacement">Remplacement</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--dark);">
+    <div class="section-label reveal" data-i18n="label.testimonials">Témoignages</div>
+    <h2 class="section-title reveal"><span data-i18n="test.title1">Ce que disent</span><em data-i18n="test.title2"> nos clients</em></h2>
+    <div class="grid-3" style="margin-top:2.5rem;">
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text" data-i18n="test1.text"></p><div class="testimonial-author"><div class="author-avatar">👤</div><div><div class="author-name" data-i18n="test1.name">Marie-France L.</div><div class="author-location" data-i18n="test1.loc">Laval, QC</div></div></div></div>
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text" data-i18n="test2.text"></p><div class="testimonial-author"><div class="author-avatar">👤</div><div><div class="author-name" data-i18n="test2.name">Jean-Pierre M.</div><div class="author-location" data-i18n="test2.loc">Sainte-Thérèse, QC</div></div></div></div>
+      <div class="testimonial-card reveal"><div class="stars">★★★★★</div><p class="testimonial-text" data-i18n="test3.text"></p><div class="testimonial-author"><div class="author-avatar">👤</div><div><div class="author-name" data-i18n="test3.name">Sophie T.</div><div class="author-location" data-i18n="test3.loc">Blainville, QC</div></div></div></div>
+    </div>
+  </section>
+
+  <div class="cta-section">
+    <div class="section-label" style="justify-content:center;margin-bottom:1rem;" data-i18n="label.ready">Prêt à commencer?</div>
+    <h2><span data-i18n="cta.real.title1">Votre projet sera</span><br><em style="color:var(--lime);" data-i18n="cta.real.title2">notre prochaine réalisation</em></h2>
+    <p data-i18n="cta.real.sub">Joignez-vous à nos milliers de clients satisfaits au Québec.</p>
+    <div class="btns"><a href="soumission.html" class="btn-primary" data-i18n="btn.request">Soumission gratuite →</a><a href="tel:18444242833" class="btn-secondary" data-i18n="btn.call">📞 1.844.424.2833</a></div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

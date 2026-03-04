@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produits — Groupe AirVert</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script src="translations.js"></script><script src="components.js"></script><script>injectSharedComponents('products');</script>
+
+  <div class="page-hero"><div class="hero-lines"></div><div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html" data-i18n="breadcrumb.home">Accueil</a> / <span data-i18n="nav.products">Produits</span></div>
+    <div class="section-label" data-i18n="label.products">Nos Produits</div>
+    <h1><em style="color:var(--lime);" data-i18n="nav.products">Produits</em></h1>
+    <p class="subtitle" data-i18n="page.products.sub">Six solutions pour chaque besoin de confort.</p>
+  </div></div>
+
+  <!-- Quick Nav -->
+  <div style="display:flex;flex-wrap:wrap;gap:0.75rem;padding:2rem clamp(1.5rem,5vw,6rem);border-bottom:1px solid var(--border);background:var(--dark);">
+    <a href="#thermopompes-murales" class="filter-btn active" data-i18n="nav.wallhp">Thermopompes murales</a>
+    <a href="#thermopompes-centrales" class="filter-btn" data-i18n="nav.centralhp">Thermopompes centrales</a>
+    <a href="#climatiseurs" class="filter-btn" data-i18n="nav.ac">Climatiseurs</a>
+    <a href="#fournaises" class="filter-btn" data-i18n="nav.furnaces">Fournaises</a>
+    <a href="#chauffe-eau" class="filter-btn" data-i18n="nav.waterheater">Chauffe-eau</a>
+    <a href="#chaudieres" class="filter-btn" data-i18n="nav.boiler">Chaudières</a>
+  </div>
+
+  <!-- THERMOPOMPE MURALE -->
+  <section id="thermopompes-murales">
+    <div class="section-label reveal"><span class="tag" data-i18n="nav.wallhp">Thermopompes murales</span></div>
+    <div class="product-detail">
+      <div class="product-detail-img reveal">🌡️</div>
+      <div>
+        <h2 class="section-title reveal"><em data-i18n="prod.wallhp.name">Thermopompes murales</em></h2>
+        <p class="section-text reveal" style="margin-top:1rem;" data-i18n="prod.wallhp.desc"></p>
+        <div style="margin-top:1.5rem;display:flex;gap:0.5rem;flex-wrap:wrap;" class="reveal"><span class="tag">-30°C</span><span class="tag">Wi-Fi</span><span class="tag">Sans conduit</span><span class="tag" data-i18n="nav.subvention">Subventions</span></div>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:2rem;">
+      <div class="card reveal">
+        <h3 data-i18n="prod.who">À qui c'est destiné</h3>
+        <p style="color:var(--muted);margin-top:0.7rem;" data-i18n="wallhp.who.p"></p>
+      </div>
+      <div class="card reveal">
+        <h3 data-i18n="wallhp.when">Quand la choisir</h3>
+        <p style="color:var(--muted);margin-top:0.7rem;" data-i18n="wallhp.when.p"></p>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:1.5rem;">
+      <div class="card reveal">
+        <h3 data-i18n="prod.adv">Avantages principaux</h3>
+        <ul style="list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:0.6rem;">
+          <li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="wallhp.adv1"></span></li>
+          <li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="wallhp.adv2"></span></li>
+          <li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="wallhp.adv3"></span></li>
+          <li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="wallhp.adv4"></span></li>
+          <li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="wallhp.adv5"></span></li>
+        </ul>
+      </div>
+      <div class="card reveal">
+        <h3 data-i18n="prod.process">Processus d'installation</h3>
+        <div style="margin-top:1rem;">
+          <div class="process-step"><div class="process-num">1</div><div><p data-i18n="wallhp.p1"></p></div></div>
+          <div class="process-step"><div class="process-num">2</div><div><p data-i18n="wallhp.p2"></p></div></div>
+          <div class="process-step"><div class="process-num">3</div><div><p data-i18n="wallhp.p3"></p></div></div>
+          <div class="process-step"><div class="process-num">4</div><div><p data-i18n="wallhp.p4"></p></div></div>
+          <div class="process-step" style="border:none;"><div class="process-num">5</div><div><p data-i18n="wallhp.p5"></p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="card reveal" style="margin-top:1.5rem;">
+      <h3 data-i18n="prod.faq">FAQ</h3>
+      <div class="faq-item"><div class="faq-q" data-i18n="wallhp.faq1.q"></div><div class="faq-a" data-i18n="wallhp.faq1.a"></div></div>
+      <div class="faq-item"><div class="faq-q" data-i18n="wallhp.faq2.q"></div><div class="faq-a" data-i18n="wallhp.faq2.a"></div></div>
+      <div class="faq-item"><div class="faq-q" data-i18n="wallhp.faq3.q"></div><div class="faq-a" data-i18n="wallhp.faq3.a"></div></div>
+    </div>
+    <div style="margin-top:2rem;text-align:center;" class="reveal"><a href="soumission.html" class="btn-primary" data-i18n="btn.request">Demander une soumission →</a></div>
+  </section>
+
+  <!-- THERMOPOMPE CENTRALE -->
+  <section id="thermopompes-centrales" style="background:var(--dark);">
+    <div class="section-label reveal"><span class="tag" data-i18n="nav.centralhp">Thermopompes centrales</span></div>
+    <div class="product-detail">
+      <div class="product-detail-img reveal" style="background:linear-gradient(135deg,#163020,#0d2016);">🏠</div>
+      <div>
+        <h2 class="section-title reveal"><em data-i18n="prod.centralhp.name">Thermopompes centrales</em></h2>
+        <p class="section-text reveal" style="margin-top:1rem;" data-i18n="prod.centralhp.desc"></p>
+        <div style="margin-top:1.5rem;display:flex;gap:0.5rem;flex-wrap:wrap;" class="reveal"><span class="tag">Économies 40%</span><span class="tag">0 émissions</span><span class="tag" data-i18n="nav.subvention">10 000$</span></div>
+      </div>
+    </div>
+    <div class="grid-2"><div class="card reveal"><h3 data-i18n="prod.who"></h3><p style="color:var(--muted);margin-top:0.7rem;" data-i18n="centralhp.who.p"></p></div><div class="card reveal"><h3 data-i18n="prod.when"></h3><p style="color:var(--muted);margin-top:0.7rem;" data-i18n="centralhp.when.p"></p></div></div>
+    <div class="grid-2" style="margin-top:1.5rem;">
+      <div class="card reveal"><h3 data-i18n="prod.adv"></h3><ul style="list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:0.6rem;"><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="centralhp.adv1"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="centralhp.adv2"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="centralhp.adv3"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="centralhp.adv4"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="centralhp.adv5"></span></li></ul></div>
+      <div class="card reveal"><h3 data-i18n="prod.process"></h3><div style="margin-top:1rem;"><div class="process-step"><div class="process-num">1</div><p data-i18n="centralhp.p1"></p></div><div class="process-step"><div class="process-num">2</div><p data-i18n="centralhp.p2"></p></div><div class="process-step"><div class="process-num">3</div><p data-i18n="centralhp.p3"></p></div><div class="process-step"><div class="process-num">4</div><p data-i18n="centralhp.p4"></p></div><div class="process-step" style="border:none;"><div class="process-num">5</div><p data-i18n="centralhp.p5"></p></div></div></div>
+    </div>
+    <div class="card reveal" style="margin-top:1.5rem;"><h3 data-i18n="prod.faq"></h3><div class="faq-item"><div class="faq-q" data-i18n="centralhp.faq1.q"></div><div class="faq-a" data-i18n="centralhp.faq1.a"></div></div><div class="faq-item"><div class="faq-q" data-i18n="centralhp.faq2.q"></div><div class="faq-a" data-i18n="centralhp.faq2.a"></div></div><div class="faq-item"><div class="faq-q" data-i18n="centralhp.faq3.q"></div><div class="faq-a" data-i18n="centralhp.faq3.a"></div></div></div>
+    <div style="margin-top:2rem;text-align:center;" class="reveal"><a href="soumission.html" class="btn-primary" data-i18n="btn.request">Soumission →</a></div>
+  </section>
+
+  <!-- CLIMATISEURS -->
+  <section id="climatiseurs">
+    <div class="section-label reveal"><span class="tag" data-i18n="nav.ac">Climatiseurs</span></div>
+    <div class="product-detail"><div class="product-detail-img reveal">❄️</div><div><h2 class="section-title reveal"><em data-i18n="prod.ac.name">Climatiseurs</em></h2><p class="section-text reveal" style="margin-top:1rem;" data-i18n="prod.ac.desc"></p><div style="margin-top:1.5rem;display:flex;gap:0.5rem;flex-wrap:wrap;" class="reveal"><span class="tag">SEER 16+</span><span class="tag">Silencieux</span></div></div></div>
+    <div class="grid-2"><div class="card reveal"><h3 data-i18n="prod.who"></h3><p style="color:var(--muted);margin-top:0.7rem;" data-i18n="ac.who.p"></p></div><div class="card reveal"><h3 data-i18n="prod.when"></h3><p style="color:var(--muted);margin-top:0.7rem;" data-i18n="ac.when.p"></p></div></div>
+    <div class="grid-2" style="margin-top:1.5rem;"><div class="card reveal"><h3 data-i18n="prod.adv"></h3><ul style="list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:0.6rem;"><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="ac.adv1"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="ac.adv2"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="ac.adv3"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="ac.adv4"></span></li></ul></div><div class="card reveal"><h3 data-i18n="prod.process"></h3><div style="margin-top:1rem;"><div class="process-step"><div class="process-num">1</div><p data-i18n="ac.p1"></p></div><div class="process-step"><div class="process-num">2</div><p data-i18n="ac.p2"></p></div><div class="process-step"><div class="process-num">3</div><p data-i18n="ac.p3"></p></div><div class="process-step"><div class="process-num">4</div><p data-i18n="ac.p4"></p></div><div class="process-step" style="border:none;"><div class="process-num">5</div><p data-i18n="ac.p5"></p></div></div></div></div>
+    <div class="card reveal" style="margin-top:1.5rem;"><h3 data-i18n="prod.faq"></h3><div class="faq-item"><div class="faq-q" data-i18n="ac.faq1.q"></div><div class="faq-a" data-i18n="ac.faq1.a"></div></div><div class="faq-item"><div class="faq-q" data-i18n="ac.faq2.q"></div><div class="faq-a" data-i18n="ac.faq2.a"></div></div><div class="faq-item"><div class="faq-q" data-i18n="ac.faq3.q"></div><div class="faq-a" data-i18n="ac.faq3.a"></div></div></div>
+    <div style="margin-top:2rem;text-align:center;" class="reveal"><a href="soumission.html" class="btn-primary" data-i18n="btn.request">Soumission →</a></div>
+  </section>
+
+  <!-- FOURNAISES -->
+  <section id="fournaises" style="background:var(--dark);">
+    <div class="section-label reveal"><span class="tag" data-i18n="nav.furnaces">Fournaises</span></div>
+    <div class="product-detail"><div class="product-detail-img reveal" style="background:linear-gradient(135deg,#2a1500,#1a0f00);">🔥</div><div><h2 class="section-title reveal"><em data-i18n="prod.furnace.name">Fournaises</em></h2><p class="section-text reveal" style="margin-top:1rem;" data-i18n="prod.furnace.desc"></p><div style="margin-top:1.5rem;display:flex;gap:0.5rem;flex-wrap:wrap;" class="reveal"><span class="tag">98% AFUE</span><span class="tag">Gaz ou électrique</span><span class="tag">15–20 ans</span></div></div></div>
+    <div class="grid-2"><div class="card reveal"><h3 data-i18n="prod.who"></h3><p style="color:var(--muted);margin-top:0.7rem;" data-i18n="furnace.who.p"></p></div><div class="card reveal"><h3 data-i18n="prod.when"></h3><p style="color:var(--muted);margin-top:0.7rem;" data-i18n="furnace.when.p"></p></div></div>
+    <div class="grid-2" style="margin-top:1.5rem;"><div class="card reveal"><h3 data-i18n="prod.adv"></h3><ul style="list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:0.6rem;"><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="furnace.adv1"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="furnace.adv2"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="furnace.adv3"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="furnace.adv4"></span></li></ul></div><div class="card reveal"><h3 data-i18n="prod.process"></h3><div style="margin-top:1rem;"><div class="process-step"><div class="process-num">1</div><p data-i18n="furnace.p1"></p></div><div class="process-step"><div class="process-num">2</div><p data-i18n="furnace.p2"></p></div><div class="process-step"><div class="process-num">3</div><p data-i18n="furnace.p3"></p></div><div class="process-step"><div class="process-num">4</div><p data-i18n="furnace.p4"></p></div><div class="process-step" style="border:none;"><div class="process-num">5</div><p data-i18n="furnace.p5"></p></div></div></div></div>
+    <div class="card reveal" style="margin-top:1.5rem;"><h3 data-i18n="prod.faq"></h3><div class="faq-item"><div class="faq-q" data-i18n="furnace.faq1.q"></div><div class="faq-a" data-i18n="furnace.faq1.a"></div></div><div class="faq-item"><div class="faq-q" data-i18n="furnace.faq2.q"></div><div class="faq-a" data-i18n="furnace.faq2.a"></div></div><div class="faq-item"><div class="faq-q" data-i18n="furnace.faq3.q"></div><div class="faq-a" data-i18n="furnace.faq3.a"></div></div></div>
+    <div style="margin-top:2rem;text-align:center;" class="reveal"><a href="soumission.html" class="btn-primary" data-i18n="btn.request">Soumission →</a></div>
+  </section>
+
+  <!-- CHAUFFE-EAU -->
+  <section id="chauffe-eau">
+    <div class="section-label reveal"><span class="tag" data-i18n="nav.waterheater">Chauffe-eau</span></div>
+    <div class="product-detail"><div class="product-detail-img reveal">🚿</div><div><h2 class="section-title reveal"><em data-i18n="prod.waterheater.name">Chauffe-eau</em></h2><p class="section-text reveal" style="margin-top:1rem;" data-i18n="prod.waterheater.desc"></p><div style="margin-top:1.5rem;display:flex;gap:0.5rem;flex-wrap:wrap;" class="reveal"><span class="tag">Réservoir</span><span class="tag">Instantané</span><span class="tag">Thermodynamique</span></div></div></div>
+    <div class="grid-2"><div class="card reveal"><h3 data-i18n="prod.who"></h3><p style="color:var(--muted);margin-top:0.7rem;" data-i18n="waterheater.who.p"></p></div><div class="card reveal"><h3 data-i18n="prod.when"></h3><p style="color:var(--muted);margin-top:0.7rem;" data-i18n="waterheater.when.p"></p></div></div>
+    <div class="grid-2" style="margin-top:1.5rem;"><div class="card reveal"><h3 data-i18n="prod.adv"></h3><ul style="list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:0.6rem;"><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="waterheater.adv1"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="waterheater.adv2"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="waterheater.adv3"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="waterheater.adv4"></span></li></ul></div><div class="card reveal"><h3 data-i18n="prod.process"></h3><div style="margin-top:1rem;"><div class="process-step"><div class="process-num">1</div><p data-i18n="waterheater.p1"></p></div><div class="process-step"><div class="process-num">2</div><p data-i18n="waterheater.p2"></p></div><div class="process-step"><div class="process-num">3</div><p data-i18n="waterheater.p3"></p></div><div class="process-step"><div class="process-num">4</div><p data-i18n="waterheater.p4"></p></div><div class="process-step" style="border:none;"><div class="process-num">5</div><p data-i18n="waterheater.p5"></p></div></div></div></div>
+    <div class="card reveal" style="margin-top:1.5rem;"><h3 data-i18n="prod.faq"></h3><div class="faq-item"><div class="faq-q" data-i18n="waterheater.faq1.q"></div><div class="faq-a" data-i18n="waterheater.faq1.a"></div></div><div class="faq-item"><div class="faq-q" data-i18n="waterheater.faq2.q"></div><div class="faq-a" data-i18n="waterheater.faq2.a"></div></div><div class="faq-item"><div class="faq-q" data-i18n="waterheater.faq3.q"></div><div class="faq-a" data-i18n="waterheater.faq3.a"></div></div></div>
+    <div style="margin-top:2rem;text-align:center;" class="reveal"><a href="soumission.html" class="btn-primary" data-i18n="btn.request">Soumission →</a></div>
+  </section>
+
+  <!-- CHAUDIÈRES -->
+  <section id="chaudieres" style="background:var(--dark);">
+    <div class="section-label reveal"><span class="tag" data-i18n="nav.boiler">Chaudières électriques</span></div>
+    <div class="product-detail"><div class="product-detail-img reveal" style="background:linear-gradient(135deg,#102030,#0a1820);">⚙️</div><div><h2 class="section-title reveal"><em data-i18n="prod.boiler.name">Chaudières électriques</em></h2><p class="section-text reveal" style="margin-top:1rem;" data-i18n="prod.boiler.desc"></p><div style="margin-top:1.5rem;display:flex;gap:0.5rem;flex-wrap:wrap;" class="reveal"><span class="tag">Hydronique</span><span class="tag">Silencieux</span><span class="tag">Plancher chauffant</span></div></div></div>
+    <div class="grid-2"><div class="card reveal"><h3 data-i18n="prod.who"></h3><p style="color:var(--muted);margin-top:0.7rem;" data-i18n="boiler.who.p"></p></div><div class="card reveal"><h3 data-i18n="prod.when"></h3><p style="color:var(--muted);margin-top:0.7rem;" data-i18n="boiler.when.p"></p></div></div>
+    <div class="grid-2" style="margin-top:1.5rem;"><div class="card reveal"><h3 data-i18n="prod.adv"></h3><ul style="list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:0.6rem;"><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="boiler.adv1"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="boiler.adv2"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="boiler.adv3"></span></li><li style="display:flex;gap:0.6rem;"><span style="color:var(--lime);">→</span><span data-i18n="boiler.adv4"></span></li></ul></div><div class="card reveal"><h3 data-i18n="prod.process"></h3><div style="margin-top:1rem;"><div class="process-step"><div class="process-num">1</div><p data-i18n="boiler.p1"></p></div><div class="process-step"><div class="process-num">2</div><p data-i18n="boiler.p2"></p></div><div class="process-step"><div class="process-num">3</div><p data-i18n="boiler.p3"></p></div><div class="process-step"><div class="process-num">4</div><p data-i18n="boiler.p4"></p></div><div class="process-step" style="border:none;"><div class="process-num">5</div><p data-i18n="boiler.p5"></p></div></div></div></div>
+    <div class="card reveal" style="margin-top:1.5rem;"><h3 data-i18n="prod.faq"></h3><div class="faq-item"><div class="faq-q" data-i18n="boiler.faq1.q"></div><div class="faq-a" data-i18n="boiler.faq1.a"></div></div><div class="faq-item"><div class="faq-q" data-i18n="boiler.faq2.q"></div><div class="faq-a" data-i18n="boiler.faq2.a"></div></div><div class="faq-item"><div class="faq-q" data-i18n="boiler.faq3.q"></div><div class="faq-a" data-i18n="boiler.faq3.a"></div></div></div>
+    <div style="margin-top:2rem;text-align:center;" class="reveal"><a href="soumission.html" class="btn-primary" data-i18n="btn.request">Soumission →</a></div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

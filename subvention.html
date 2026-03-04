@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subventions — Groupe AirVert</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script src="translations.js"></script><script src="components.js"></script><script>injectSharedComponents('subvention');</script>
+
+  <div class="page-hero"><div class="hero-lines"></div><div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html" data-i18n="breadcrumb.home">Accueil</a> / <span data-i18n="nav.subvention">Subvention</span></div>
+    <div class="section-label" data-i18n="page.sub.label">Subventions gouvernementales</div>
+    <h1><em style="color:var(--lime);" data-i18n="page.sub.h1a">Des milliers</em><span data-i18n="page.sub.h1b"> à récupérer</span></h1>
+    <p class="subtitle" data-i18n="page.sub.sub">Les gouvernements québécois et canadien offrent d'importantes aides financières.</p>
+  </div></div>
+
+  <!-- 3 PROGRAMS -->
+  <section>
+    <div class="grid-3">
+      <div class="grant-card reveal">
+        <div style="font-size:2.5rem;">🌿</div>
+        <div>
+          <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);" data-i18n="sub.reno.org">Gouvernement du Québec</div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;margin-top:0.3rem;" data-i18n="sub.reno.title">Programme Rénoclimat</h3>
+        </div>
+        <div class="grant-amount" data-i18n="sub.reno.amount">Jusqu'à 10 000$</div>
+        <p style="color:var(--muted);font-size:0.9rem;" data-i18n="sub.reno.desc"></p>
+        <div>
+          <div style="font-size:0.78rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--lime);margin-bottom:0.6rem;">Qui est admissible?</div>
+          <div style="display:flex;flex-direction:column;gap:0.4rem;">
+            <div style="display:flex;gap:0.5rem;font-size:0.88rem;"><span style="color:var(--lime);">✓</span><span data-i18n="sub.reno.e1"></span></div>
+            <div style="display:flex;gap:0.5rem;font-size:0.88rem;"><span style="color:var(--lime);">✓</span><span data-i18n="sub.reno.e2"></span></div>
+            <div style="display:flex;gap:0.5rem;font-size:0.88rem;"><span style="color:var(--lime);">✓</span><span data-i18n="sub.reno.e3"></span></div>
+          </div>
+        </div>
+        <a href="soumission.html" class="btn-primary" data-i18n="btn.request">Vérifier mon admissibilité →</a>
+      </div>
+
+      <div class="grant-card reveal" style="border-color:rgba(198,241,53,0.3);background:linear-gradient(135deg,rgba(198,241,53,0.05),var(--card));">
+        <div style="font-size:2.5rem;">⚡</div>
+        <div>
+          <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);" data-i18n="sub.lv.org">Hydro-Québec</div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;margin-top:0.3rem;" data-i18n="sub.lv.title">LogisVert</h3>
+        </div>
+        <div class="grant-amount" data-i18n="sub.lv.amount">Jusqu'à 2 500$</div>
+        <p style="color:var(--muted);font-size:0.9rem;" data-i18n="sub.lv.desc"></p>
+        <div>
+          <div style="font-size:0.78rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--lime);margin-bottom:0.6rem;">Qui est admissible?</div>
+          <div style="display:flex;flex-direction:column;gap:0.4rem;">
+            <div style="display:flex;gap:0.5rem;font-size:0.88rem;"><span style="color:var(--lime);">✓</span><span data-i18n="sub.lv.e1"></span></div>
+            <div style="display:flex;gap:0.5rem;font-size:0.88rem;"><span style="color:var(--lime);">✓</span><span data-i18n="sub.lv.e2"></span></div>
+            <div style="display:flex;gap:0.5rem;font-size:0.88rem;"><span style="color:var(--lime);">✓</span><span data-i18n="sub.lv.e3"></span></div>
+          </div>
+        </div>
+        <a href="soumission.html" class="btn-primary" data-i18n="btn.request">Vérifier mon admissibilité →</a>
+      </div>
+
+      <div class="grant-card reveal">
+        <div style="font-size:2.5rem;">🏛️</div>
+        <div>
+          <div style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);" data-i18n="sub.fed.org">Gouvernement du Canada</div>
+          <h3 style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;margin-top:0.3rem;" data-i18n="sub.fed.title">Canada Rénove</h3>
+        </div>
+        <div class="grant-amount" data-i18n="sub.fed.amount">Jusqu'à 5 000$</div>
+        <p style="color:var(--muted);font-size:0.9rem;" data-i18n="sub.fed.desc"></p>
+        <div>
+          <div style="font-size:0.78rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--lime);margin-bottom:0.6rem;">Qui est admissible?</div>
+          <div style="display:flex;flex-direction:column;gap:0.4rem;">
+            <div style="display:flex;gap:0.5rem;font-size:0.88rem;"><span style="color:var(--lime);">✓</span><span data-i18n="sub.fed.e1"></span></div>
+            <div style="display:flex;gap:0.5rem;font-size:0.88rem;"><span style="color:var(--lime);">✓</span><span data-i18n="sub.fed.e2"></span></div>
+            <div style="display:flex;gap:0.5rem;font-size:0.88rem;"><span style="color:var(--lime);">✓</span><span data-i18n="sub.fed.e3"></span></div>
+          </div>
+        </div>
+        <a href="soumission.html" class="btn-primary" data-i18n="btn.request">Vérifier mon admissibilité →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOTAL POTENTIAL -->
+  <section style="background:linear-gradient(135deg,#0d2016,#163020);">
+    <div style="text-align:center;max-width:700px;margin:0 auto;">
+      <div class="section-label reveal" style="justify-content:center;" data-i18n="sub.eligible.label">Admissibilité</div>
+      <h2 class="section-title reveal" style="font-size:2.5rem;">
+        <em>Total possible :</em> <span style="color:var(--lime);">17 500$</span>
+      </h2>
+      <p class="section-text reveal" style="margin:1.2rem auto;" data-i18n="sub.eligible.p"></p>
+      <div class="reveal" style="margin-top:2rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="soumission.html" class="btn-primary" data-i18n="btn.request">Analyser mes subventions →</a>
+        <a href="tel:18444242833" class="btn-secondary" data-i18n="btn.call">📞 1.844.424.2833</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section>
+    <div class="section-label reveal" data-i18n="label.howworks">Comment ça marche</div>
+    <h2 class="section-title reveal"><em data-i18n="sub.steps.title">Comment ça marche</em></h2>
+    <div class="grid-4" style="margin-top:2.5rem;">
+      <div class="card reveal" style="text-align:center;">
+        <div style="width:56px;height:56px;border-radius:50%;background:rgba(198,241,53,0.1);border:1px solid rgba(198,241,53,0.3);display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:var(--lime);">1</div>
+        <h3 data-i18n="sub.step1.t">Soumission gratuite</h3><p data-i18n="sub.step1.d"></p>
+      </div>
+      <div class="card reveal" style="text-align:center;">
+        <div style="width:56px;height:56px;border-radius:50%;background:rgba(198,241,53,0.1);border:1px solid rgba(198,241,53,0.3);display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:var(--lime);">2</div>
+        <h3 data-i18n="sub.step2.t">On s'occupe des démarches</h3><p data-i18n="sub.step2.d"></p>
+      </div>
+      <div class="card reveal" style="text-align:center;">
+        <div style="width:56px;height:56px;border-radius:50%;background:rgba(198,241,53,0.1);border:1px solid rgba(198,241,53,0.3);display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:var(--lime);">3</div>
+        <h3 data-i18n="sub.step3.t">Travaux réalisés</h3><p data-i18n="sub.step3.d"></p>
+      </div>
+      <div class="card reveal" style="text-align:center;">
+        <div style="width:56px;height:56px;border-radius:50%;background:rgba(198,241,53,0.1);border:1px solid rgba(198,241,53,0.3);display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:var(--lime);">4</div>
+        <h3 data-i18n="sub.step4.t">Vous recevez votre remboursement</h3><p data-i18n="sub.step4.d"></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-section">
+    <div class="section-label" style="justify-content:center;margin-bottom:1rem;" data-i18n="label.ready">Prêt à commencer?</div>
+    <h2><span data-i18n="cta.sub.title1">Maximisez vos</span><em style="color:var(--lime);" data-i18n="cta.sub.title2"> subventions</em></h2>
+    <p data-i18n="cta.sub.sub">Demandez votre soumission gratuite et laissez-nous analyser vos droits.</p>
+    <div class="btns"><a href="soumission.html" class="btn-primary" data-i18n="btn.request">Soumission gratuite →</a><a href="tel:18444242833" class="btn-secondary" data-i18n="btn.call">📞 1.844.424.2833</a></div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

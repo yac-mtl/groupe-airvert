@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soumission gratuite — Groupe AirVert</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script src="translations.js"></script><script src="components.js"></script><script>injectSharedComponents('soumission');</script>
+
+  <div class="page-hero"><div class="hero-lines"></div><div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html" data-i18n="breadcrumb.home">Accueil</a> / <span data-i18n="nav.soumission">Soumission</span></div>
+    <div class="section-label" data-i18n="page.sou.label">Soumission</div>
+    <h1><em style="color:var(--lime);" data-i18n="page.sou.h1a">Soumission</em><span data-i18n="page.sou.h1b"> gratuite</span></h1>
+    <p class="subtitle" data-i18n="page.sou.sub">Remplissez le formulaire. Un conseiller vous contacte sous 24h.</p>
+  </div></div>
+
+  <section>
+    <div class="contact-grid">
+      <!-- LEFT: info -->
+      <div class="contact-info">
+        <div class="card reveal" style="padding:2rem;">
+          <h3 style="font-size:1.1rem;margin-bottom:1.2rem;" data-i18n="sou.info.title">Ce que vous obtenez</h3>
+          <div class="values-list">
+            <div class="value-item"><span class="value-icon">📄</span><div><p data-i18n="sou.info1">Soumission détaillée par écrit</p></div></div>
+            <div class="value-item"><span class="value-icon">🤝</span><div><p data-i18n="sou.info2">Sans engagement, sans pression</p></div></div>
+            <div class="value-item"><span class="value-icon">⚡</span><div><p data-i18n="sou.info3">Réponse garantie sous 24h</p></div></div>
+            <div class="value-item"><span class="value-icon">💰</span><div><p data-i18n="sou.info4">Analyse des subventions disponibles</p></div></div>
+            <div class="value-item"><span class="value-icon">🏆</span><div><p data-i18n="sou.info5">Technicien certifié RBQ</p></div></div>
+          </div>
+        </div>
+
+        <div class="card reveal" style="padding:2rem;text-align:center;">
+          <div style="font-size:3rem;margin-bottom:1rem;">📞</div>
+          <h4 style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.5rem;" data-i18n="sou.phone.label">Préférez-vous appeler?</h4>
+          <a href="tel:18444242833" style="font-size:1.3rem;font-weight:700;color:var(--lime);text-decoration:none;display:block;margin-bottom:0.4rem;">1.514.444.7483</a>
+          <p style="color:var(--muted);font-size:0.82rem;" data-i18n="sou.phone.sub">Disponibles 24h/7j pour les urgences</p>
+          <a href="tel:15144447483" class="btn-primary" style="margin-top:1.2rem;" data-i18n="btn.callnow">📞 Appeler maintenant</a>
+        </div>
+
+        <div class="card reveal" style="padding:1.5rem;">
+          <span class="rbq-badge" style="display:inline-block;margin-bottom:0.8rem;">RBQ 5798-0880-01</span>
+          <p style="color:var(--muted);font-size:0.85rem;">Groupe AirVert est entièrement certifié RBQ. Tous nos travaux respectent les normes de construction du Québec.</p>
+        </div>
+      </div>
+
+      <!-- RIGHT: FORM -->
+      <div class="form-wrap reveal">
+        <h3><em style="color:var(--lime);" data-i18n="page.sou.h1a">Soumission</em><span data-i18n="page.sou.h1b"> gratuite</span></h3>
+        <p style="color:var(--muted);font-size:0.9rem;margin-bottom:2rem;" data-i18n="page.sou.sub"></p>
+        <form class="contact-form">
+          <div class="form-row">
+            <div class="form-group"><label data-i18n="form.name">Prénom</label><input type="text" data-i18n-placeholder="form.name" required></div>
+            <div class="form-group"><label data-i18n="form.lastname">Nom</label><input type="text" data-i18n-placeholder="form.lastname" required></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label data-i18n="form.phone">Téléphone</label><input type="tel" placeholder="(514) 000-0000" required></div>
+            <div class="form-group"><label data-i18n="form.email">Courriel</label><input type="email" placeholder="nom@exemple.com" required></div>
+          </div>
+          <div class="form-group"><label data-i18n="form.city">Ville</label><input type="text" data-i18n-placeholder="form.city" required></div>
+          <div class="form-group">
+            <label data-i18n="form.project">Type de projet</label>
+            <select>
+              <option value="" disabled selected data-i18n="form.project.ph">Sélectionnez…</option>
+              <option data-i18n="form.p1">Installation thermopompe murale</option>
+              <option data-i18n="form.p2">Installation thermopompe centrale</option>
+              <option data-i18n="form.p3">Installation climatiseur</option>
+              <option data-i18n="form.p4">Installation fournaise</option>
+              <option data-i18n="form.p5">Remplacement chauffe-eau</option>
+              <option data-i18n="form.p6">Installation chaudière électrique</option>
+              <option data-i18n="form.p7">Réparation / Entretien</option>
+              <option data-i18n="form.p8">Inspection / Évaluation</option>
+              <option data-i18n="form.p9">Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-i18n="form.building">Type de bâtiment</label>
+            <select>
+              <option value="" disabled selected data-i18n="form.building.ph">Type de bâtiment…</option>
+              <option data-i18n="form.b1">Résidence unifamiliale</option>
+              <option data-i18n="form.b2">Condo / Appartement</option>
+              <option data-i18n="form.b3">Commerce / Bureau</option>
+              <option data-i18n="form.b4">Bâtiment industriel</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-i18n="form.message">Description</label>
+            <textarea data-i18n-placeholder="form.message.ph"></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;justify-content:center;border:none;font-family:'DM Sans',sans-serif;font-size:1rem;" data-i18n="btn.send">Envoyer →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRANT TEASER -->
+  <section style="background:var(--dark);">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2rem;">
+      <div>
+        <div class="section-label reveal" data-i18n="label.grants">Subventions</div>
+        <h2 class="section-title reveal" style="font-size:2rem;"><em data-i18n="page.sub.h1a">Des milliers</em><span data-i18n="page.sub.h1b"> à récupérer</span></h2>
+        <p class="section-text reveal" data-i18n="sub.eligible.p"></p>
+      </div>
+      <div class="reveal"><a href="subvention.html" class="btn-primary" data-i18n="btn.seegrants">Voir les subventions →</a></div>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
